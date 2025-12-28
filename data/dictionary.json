@@ -1,0 +1,151 @@
+{
+  "brij_to_hindi": {
+    "राधे": "राधा",
+    "कान्हा": "कृष्ण",
+    "श्याम": "कृष्ण",
+    "लाला": "कृष्ण",
+    "गोविंद": "कृष्ण",
+    "माधव": "कृष्ण",
+
+    "गोकुल": "गोकुल",
+    "ब्रज": "ब्रज",
+    "वृंदावन": "वृंदावन",
+
+    "गोपी": "गोपी",
+    "सखी": "सखी",
+
+    "माखन": "मक्खन",
+    "दही": "दही",
+    "छाछ": "मट्ठा",
+
+    "बंसी": "बांसुरी",
+    "मुरली": "बांसुरी",
+
+    "नंद": "नंद बाबा",
+    "यशोदा": "यशोदा माता",
+
+    "यमुना": "यमुना",
+    "जमुना": "यमुना",
+
+    "लीला": "दिव्य क्रीड़ा",
+    "भाव": "भावना",
+    "मान": "स्वाभिमान",
+    "विरह": "वियोग"
+  }
+,
+
+  "brij_to_english": {
+    "राधे": "Radha",
+    "राधा": "Radha",
+    "श्री राधा": "Radha",
+    "लाडली": "Radha",
+    "स्वामिनी": "Radha (beloved lady)",
+    "श्रीजी": "Radha (revered form)",
+    "वृषभानु नंदिनी": "Radha",
+
+    "कान्हा": "Krishna",
+    "श्याम": "Krishna",
+    "लाला": "Krishna (affectionate)",
+    "नंदलाल": "Krishna (son of Nanda)",
+    "गोपाल": "Krishna (protector of cows)",
+    "गोविंद": "Krishna",
+    "माधव": "Krishna",
+    "मुरारी": "Krishna",
+
+    "ब्रज": "Braj",
+    "व्रज": "Braj",
+    "वृंदावन": "Vrindavan",
+    "धाम": "Holy land",
+    "गोकुल": "Gokul",
+    "बरसाना": "Barsana",
+    "नंदगांव": "Nandgaon",
+    "गांव": "Village",
+    "कुंज": "Grove",
+    "वन": "Forest",
+
+    "गोपी": "Gopi",
+    "सखी": "Female companion",
+    "मैया": "Mother (affectionate)",
+    "मैयाँ": "Mother (Braj usage)",
+    "बाबा": "Father / Elder",
+
+    "माखन": "Butter",
+    "दही": "Curd",
+    "छाछ": "Buttermilk",
+    "मट्ठा": "Buttermilk",
+
+    "बंसी": "Flute",
+    "मुरली": "Flute",
+
+    "यमुना": "Yamuna River",
+    "जमुना": "Yamuna River",
+    "घाट": "River steps",
+
+    "लीला": "Divine play",
+    "भाव": "Emotion / inner feeling",
+    "प्रेम": "Pure love",
+    "भक्ति": "Devotion",
+    "सेवा": "Service",
+    "दर्शन": "Sacred viewing",
+    "स्मरण": "Remembrance",
+    "विरह": "Separation / longing",
+    "मान": "Dignity / loving pride",
+
+    "निकुंज": "Sacred private grove",
+    "निधिवन": "Nidhivan (sacred forest)",
+    "सेवाकुंज": "Seva Kunj (service grove)",
+
+    "बिहारी": "Banke Bihari",
+    "बांकेबिहारी": "Banke Bihari",
+    "राधारमण": "Radha Raman",
+
+    "ठाकुर": "Beloved deity",
+    "ठाकुरजी": "Beloved deity (respectful)",
+    "गोस्वामी": "Saint / caretaker",
+    "संत": "Saint",
+
+    "प्रसाद": "Blessed food",
+    "भोग": "Food offering",
+    "आरती": "Lamp offering ritual",
+    "परिक्रमा": "Sacred circumambulation",
+
+    "रास": "Sacred dance",
+    "लीलास्थल": "Sacred place",
+    "मंदिर": "Temple",
+
+    "चुप": "Silence",
+    "चुप्पी": "Quietness",
+    "धीरे": "Slowly",
+    "जल्दी": "Haste",
+
+    "मन": "Mind / heart",
+    "मनभाव": "Inner feeling",
+    "शांति": "Peace",
+    "धैर्य": "Patience",
+
+    "अपना": "One's own",
+    "पराया": "Outsider",
+    "अपनापन": "Sense of belonging",
+
+    "सेहज": "Natural / effortless",
+    "सरल": "Simple",
+    "भरोसा": "Trust",
+
+    "नियम": "Rule",
+    "मर्यादा": "Dignity / restraint",
+    "रीति": "Tradition",
+
+    "पधारो": "Please come",
+    "बैठो": "Please sit",
+    "देखो": "Look / observe",
+    "सुनो": "Listen",
+
+    "हो जावे": "It will happen",
+    "देखी जावे": "We shall see",
+    "समय देओ": "Give time",
+
+    "राधे राधे": "Salutation to Radha",
+    "जय श्री राधे": "Victory to Radha",
+    "जय श्री श्याम": "Victory to Krishna"
+  }
+}

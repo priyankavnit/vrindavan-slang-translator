@@ -1,0 +1,148 @@
+{
+  "vocabulary": [
+    {
+      "brij_term": "राधे",
+      "hindi_translation": "राधा जी",
+      "english_translation": "Radha",
+      "category": "devotional",
+      "subcategory": "deity_names",
+      "cultural_context": {
+        "spiritual_significance": "Divine consort of Krishna, representing divine love and devotion. Used as a term of endearment and reverence.",
+        "historical_background": "Central figure in Brij devotion, represents the soul's longing for the divine",
+        "related_concepts": ["Krishna", "devotion", "divine_love", "bhakti"],
+        "confidence": 0.95
+      },
+      "tags": ["devotional", "spiritual", "formal", "radha", "greeting"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.95,
+      "needs_review": false
+    },
+    {
+      "brij_term": "कान्हा",
+      "hindi_translation": "कृष्ण",
+      "english_translation": "Krishna",
+      "category": "devotional",
+      "subcategory": "deity_names",
+      "cultural_context": {
+        "spiritual_significance": "Affectionate name for Lord Krishna, emphasizing his playful and loving nature",
+        "historical_background": "Used in bhajans, prayers, and casual devotional conversation",
+        "related_concepts": ["Radha", "devotion", "leela", "childhood"],
+        "confidence": 0.9
+      },
+      "tags": ["devotional", "spiritual", "krishna", "affectionate"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    {
+      "brij_term": "श्याम",
+      "hindi_translation": "कृष्ण",
+      "english_translation": "Krishna (the dark one)",
+      "category": "devotional",
+      "subcategory": "deity_names",
+      "cultural_context": {
+        "spiritual_significance": "Refers to Krishna's dark complexion, symbolizing the infinite and mysterious nature of the divine",
+        "historical_background": "Classical name used in devotional literature and bhajans",
+        "related_concepts": ["Krishna", "beauty", "mystery", "infinite"],
+        "confidence": 0.9
+      },
+      "tags": ["devotional", "spiritual", "krishna", "classical"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    {
+      "brij_term": "गोपाल",
+      "hindi_translation": "गोपाल",
+      "english_translation": "Gopal (protector of cows)",
+      "category": "devotional",
+      "subcategory": "deity_names",
+      "cultural_context": {
+        "spiritual_significance": "Krishna as the protector and lover of cows, symbolizing care for all creation",
+        "historical_background": "Name emphasizing Krishna's pastoral life in Vrindavan",
+        "related_concepts": ["Krishna", "protection", "cows", "pastoral_life"],
+        "confidence": 0.9
+      },
+      "tags": ["devotional", "spiritual", "krishna", "pastoral"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    {
+      "brij_term": "गिरिधर",
+      "hindi_translation": "गिरिधर",
+      "english_translation": "Giridhar (holder of the mountain)",
+      "category": "devotional",
+      "subcategory": "deity_names",
+      "cultural_context": {
+        "spiritual_significance": "Krishna who lifted Govardhan mountain to protect villagers from Indra's wrath",
+        "historical_background": "Refers to the famous leela of lifting Govardhan hill",
+        "related_concepts": ["Krishna", "Govardhan", "protection", "leela"],
+        "confidence": 0.9
+      },
+      "tags": ["devotional", "spiritual", "krishna", "govardhan"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    {
+      "brij_term": "मुरली",
+      "hindi_translation": "बांसुरी",
+      "english_translation": "flute",
+      "category": "devotional",
+      "subcategory": "instruments",
+      "cultural_context": {
+        "spiritual_significance": "Krishna's divine flute that enchanted all of creation, represents the call of the divine",
+        "historical_background": "Central to Krishna's iconography and devotional music",
+        "related_concepts": ["Krishna", "music", "enchantment", "divine_call"],
+        "confidence": 0.95
+      },
+      "tags": ["devotional", "music", "krishna", "spiritual", "instrument"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.95,
+      "needs_review": false
+    },
+    {
+      "brij_term": "रास",
+      "hindi_translation": "रास लीला",
+      "english_translation": "divine dance",
+      "category": "devotional",
+      "subcategory": "leela",
+      "cultural_context": {
+        "spiritual_significance": "Divine dance of Krishna with the gopis, symbolizing the soul's union with the divine",
+        "historical_background": "Central spiritual metaphor in Brij tradition",
+        "related_concepts": ["Krishna", "gopis", "divine_union", "dance"],
+        "confidence": 0.9
+      },
+      "tags": ["devotional", "spiritual", "krishna", "dance", "leela"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    {
+      "brij_term": "भक्ति",
+      "hindi_translation": "भक्ति",
+      "english_translation": "devotion",
+      "category": "devotional",
+      "subcategory": "concepts",
+      "cultural_context": {
+        "spiritual_significance": "Pure love and devotion towards the divine, the path of the heart",
+        "historical_background": "Central concept in Brij spirituality and Krishna consciousness",
+        "related_concepts": ["love", "surrender", "devotion", "spiritual_path"],
+        "confidence": 0.95
+      },
+      "tags": ["devotional", "spiritual", "concept", "path"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.95,
+      "needs_review": false
+    }
+  ]
+}

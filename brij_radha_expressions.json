@@ -1,0 +1,128 @@
+[
+  {
+    "brij": "radha braj ki atma hai",
+    "hindi": "radha ko braj ki aatma maana jaata hai",
+    "english": "Radha is considered the soul of Braj",
+    "subtext": "Radha defines the emotional identity of Vrindavan",
+    "category": "place_identity"
+  },
+  {
+    "brij": "radha ke bina braj soona hai",
+    "hindi": "radha ke bina braj khaali maana jaata hai",
+    "english": "Without Radha, Braj feels empty",
+    "subtext": "Radha gives meaning to the land itself",
+    "category": "place_identity"
+  },
+  {
+    "brij": "radha ka naam pehle liya jaata hai",
+    "hindi": "braj mein pehle radha ka naam liya jaata hai",
+    "english": "Radha's name is spoken first in Braj",
+    "subtext": "love and emotion come before joy",
+    "category": "belief_expression"
+  },
+  {
+    "brij": "radha bhaav ka swaroop hai",
+    "hindi": "radha bhavna ka roop maana jaata hai",
+    "english": "Radha represents pure emotional essence",
+    "subtext": "Radha symbolizes feeling, not authority",
+    "category": "belief_expression"
+  },
+  {
+    "brij": "radha bina shyam bhi adhoore hain",
+    "hindi": "radha ke bina krishna bhi adhoore maane jaate hain",
+    "english": "Even Krishna is considered incomplete without Radha",
+    "subtext": "Radha is central, not secondary",
+    "category": "belief_expression"
+  },
+  {
+    "brij": "radha ka prem sehaj hota hai",
+    "hindi": "radha ka prem natural aur shant hota hai",
+    "english": "Radha's love is natural and calm",
+    "subtext": "love does not need display in Braj",
+    "category": "emotional_state"
+  },
+  {
+    "brij": "radha ka roothna bhi prem hai",
+    "hindi": "radha ka roothna bhi prem ka hi roop hai",
+    "english": "Radha's displeasure is also a form of love",
+    "subtext": "emotional depth is respected",
+    "category": "emotional_state"
+  },
+  {
+    "brij": "radha ka maan sabse upar hai",
+    "hindi": "radha ka swabhimaan sabse bada maana jaata hai",
+    "english": "Radha's dignity is held above all",
+    "subtext": "self-respect is sacred in love",
+    "category": "belief_expression"
+  },
+  {
+    "brij": "radha ki chuppi bhi bolti hai",
+    "hindi": "radha ki khamoshi bhi arth rakhti hai",
+    "english": "Radha's silence also speaks",
+    "subtext": "silence is an emotional language",
+    "category": "speech_style"
+  },
+  {
+    "brij": "radha bina leela poori nahi",
+    "hindi": "radha ke bina krishna ki leela poori nahi hoti",
+    "english": "Krishna's divine play is incomplete without Radha",
+    "subtext": "Radha gives meaning to action",
+    "category": "belief_expression"
+  },
+  {
+    "brij": "radha ka bhaav samajhne se braj samajh aata hai",
+    "hindi": "radha ke bhaav ko samajhne se braj ko samjha ja sakta hai",
+    "english": "Understanding Radha's emotion helps understand Braj",
+    "subtext": "culture is emotional, not historical",
+    "category": "place_identity"
+  },
+  {
+    "brij": "radha ka naam lene se braj ka bhaav aata hai",
+    "hindi": "radha ka naam lene se braj ki bhavna mehsoos hoti hai",
+    "english": "Taking Radha's name brings the feeling of Braj",
+    "subtext": "emotional grounding through Radha",
+    "category": "emotional_reassurance"
+  },
+  {
+    "brij": "radha ke bhaav bina bhakti adhuri hai",
+    "hindi": "radha ke bhaav ke bina bhakti poori nahi hoti",
+    "english": "Devotion is incomplete without Radha's emotion",
+    "subtext": "emotion over ritual",
+    "category": "belief_expression"
+  },
+  {
+    "brij": "radha braj ko sambhaalti hai",
+    "hindi": "radha ko braj ki rakshak maana jaata hai",
+    "english": "Radha is believed to protect Braj",
+    "subtext": "maternal emotional guardianship",
+    "category": "daily_belief"
+  },
+  {
+    "brij": "radha ke bina shyam bhi chup ho jaate hain",
+    "hindi": "radha ke bina krishna bhi shant ho jaate hain",
+    "english": "Without Radha, even Krishna becomes quiet",
+    "subtext": "Radha animates joy itself",
+    "category": "emotional_state"
+  },
+  {
+    "brij": "radha ka prem dikhaya nahi jaata",
+    "hindi": "radha ka prem pradarshan ke liye nahi hota",
+    "english": "Radha's love is not meant to be displayed",
+    "subtext": "intimacy is private",
+    "category": "speech_style"
+  },
+  {
+    "brij": "radha ke naam se hi darshan poora hota hai",
+    "hindi": "sirf krishna nahi, radha ka naam bhi darshan ko poora karta hai",
+    "english": "Darshan feels complete only with Radha's name",
+    "subtext": "Radha completes spiritual experience",
+    "category": "belief_expression"
+  },
+  {
+    "brij": "radha ka bhaav hi braj ki maryada hai",
+    "hindi": "radha ka bhaav braj ki maryada maana jaata hai",
+    "english": "Radha's emotional conduct defines Brij's dignity",
+    "subtext": "ethical behavior rooted in emotion",
+    "category": "place_identity"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "brij": "radhe radhe",
+    "hindi": "radha rani ko pranam",
+    "english": "salutations to Radha",
+    "subtext": "emotional greeting, humility before speaking",
+    "category": "greeting"
+  },
+  {
+    "brij": "pehle radha, phir shyam",
+    "hindi": "pehle radha ka smaran, phir krishna ka",
+    "english": "Radha is remembered before Krishna",
+    "subtext": "love precedes joy in Braj culture",
+    "category": "belief_expression"
+  },
+  {
+    "brij": "radha bina shyam adhoore hain",
+    "hindi": "radha ke bina krishna poore nahi maane jaate",
+    "english": "Krishna is incomplete without Radha",
+    "subtext": "Radha is emotional center, not secondary",
+    "category": "belief_expression"
+  },
+  {
+    "brij": "radha toh bhaav hai",
+    "hindi": "radha bhavna ka swaroop hain",
+    "english": "Radha represents pure emotion",
+    "subtext": "Radha is a feeling, not just a person",
+    "category": "belief_expression"
+  },
+  {
+    "brij": "shyam apni marzi ke hain",
+    "hindi": "krishna apni ichha se kaam karte hain",
+    "english": "Krishna acts by his own will",
+    "subtext": "no fixed rules or guarantees",
+    "category": "daily_belief"
+  },
+  {
+    "brij": "shyam sambhaal lenge",
+    "hindi": "krishna sab sambhaal lenge",
+    "english": "Krishna will take care of it",
+    "subtext": "emotional reassurance, not certainty",
+    "category": "emotional_reassurance"
+  },
+  {
+    "brij": "radha ka maan sabse bada",
+    "hindi": "radha ka swabhimaan sabse uncha maana jaata hai",
+    "english": "Radha's dignity is considered the highest",
+    "subtext": "self-respect is sacred in love",
+    "category": "belief_expression"
+  },
+  {
+    "brij": "shyam bina radha soona lage",
+    "hindi": "radha ke bina krishna adhoore lagte hain",
+    "english": "Without Radha, Krishna feels incomplete",
+    "subtext": "interdependence of love and joy",
+    "category": "emotional_state"
+  },
+  {
+    "brij": "radha ka bhaav samajhna mushkil hai",
+    "hindi": "radha ke prem ko samajhna aasaan nahi",
+    "english": "Radha's love is hard to understand",
+    "subtext": "deep love is silent and intense",
+    "category": "emotional_state"
+  },
+  {
+    "brij": "braj radha se hi pehchaana jaata hai",
+    "hindi": "braj ko radha ke naam se jaana jaata hai",
+    "english": "Braj is identified through Radha",
+    "subtext": "Radha defines the land emotionally",
+    "category": "place_identity"
+  },
+  {
+    "brij": "shyam ka swabhav natkhat hai",
+    "hindi": "krishna ka swabhav shararti maana jaata hai",
+    "english": "Krishna is known for his playful nature",
+    "subtext": "playfulness is affection, not mischief",
+    "category": "character_trait"
+  },
+  {
+    "brij": "radha ka gussa bhi prem hai",
+    "hindi": "radha ka roothna bhi prem ka hi roop hai",
+    "english": "Even Radha's anger is a form of love",
+    "subtext": "emotional depth, not conflict",
+    "category": "emotional_state"
+  },
+  {
+    "brij": "shyam bina braj adhoora hai",
+    "hindi": "krishna ke bina braj poora nahi maana jaata",
+    "english": "Braj is incomplete without Krishna",
+    "subtext": "Krishna as joy of the land",
+    "category": "place_identity"
+  },
+  {
+    "brij": "radha-shyam ki baat bhaav se hoti hai",
+    "hindi": "radha-krishna ki baatein bhavna se judi hoti hain",
+    "english": "Radha–Krishna are spoken of emotionally",
+    "subtext": "not factual discussion, emotional language",
+    "category": "speech_style"
+  },
+  {
+    "brij": "radha ke bina leela adhoori hai",
+    "hindi": "radha ke bina krishna ki leela poori nahi hoti",
+    "english": "Krishna's play is incomplete without Radha",
+    "subtext": "Radha gives meaning to leela",
+    "category": "belief_expression"
+  },
+  {
+    "brij": "shyam toh apna hi hai",
+    "hindi": "krishna ko apna maana jaata hai",
+    "english": "Krishna is considered one of our own",
+    "subtext": "intimate, family-like relationship",
+    "category": "daily_belief"
+  },
+  {
+    "brij": "radha ka naam lene se mann shaant hota hai",
+    "hindi": "radha ka naam lene se mann ko shanti milti hai",
+    "english": "Taking Radha's name brings peace",
+    "subtext": "emotional grounding, not ritual instruction",
+    "category": "emotional_reassurance"
+  },
+  {
+    "brij": "braj ka bhaav radha-shyam se hi hai",
+    "hindi": "braj ki bhavna radha-krishna se judi hai",
+    "english": "Braj's emotional identity comes from Radha–Krishna",
+    "subtext": "culture shaped by emotion, not events",
+    "category": "place_identity"
+  },
+  {
+    "brij": "shyam bina muskaan adhuri hai",
+    "hindi": "krishna ke bina khushi adhoori lagti hai",
+    "english": "Without Krishna, joy feels incomplete",
+    "subtext": "Krishna symbolizes happiness",
+    "category": "emotional_state"
+  },
+  {
+    "brij": "radha ka prem bolta nahi",
+    "hindi": "radha ka prem shabdon mein nahi hota",
+    "english": "Radha's love doesn't need words",
+    "subtext": "silence as emotional expression",
+    "category": "emotional_state"
+  }
+]

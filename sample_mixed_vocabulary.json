@@ -1,0 +1,31 @@
+[
+  {
+    "brij_word": "maiya",
+    "plain_hindi": "maa",
+    "english": "mother",
+    "usage_context": "affectionate, devotional",
+    "notes": "used for Yamuna or elders"
+  },
+  {
+    "brij_phrase": "kal dekhenge",
+    "plain_hindi": "shayad kal, pakka nahi",
+    "english": "maybe tomorrow",
+    "subtext": "soft delay, polite refusal",
+    "tone": "gentle",
+    "scenario": "daily conversation"
+  },
+  {
+    "place": "Nidhivan",
+    "brij_phrase": "raat ki baat nahi karte",
+    "plain_hindi": "is par charcha nahi hoti",
+    "english": "people avoid discussing it",
+    "reason": "respect and privacy"
+  },
+  {
+    "brij_line": "yamuna maiya paavan karo",
+    "plain_hindi": "yamuna maa humein pavitra karo",
+    "english": "mother Yamuna, purify us",
+    "used_when": "morning river visit",
+    "emotion": "gratitude"
+  }
+]

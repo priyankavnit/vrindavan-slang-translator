@@ -1,0 +1,114 @@
+[
+  {
+    "brij": "vrindavan dham apni jagah hai",
+    "hindi": "vrindavan dham ko bahut vishesh maana jaata hai",
+    "english": "Vrindavan Dham holds a very special place",
+    "subtext": "this land is sacred, behave accordingly",
+    "category": "place_identity"
+  },
+  {
+    "brij": "dham mein har baat dheere hoti hai",
+    "hindi": "dham mein kaam aur baatein dheere hoti hain",
+    "english": "everything moves slowly in the Dham",
+    "subtext": "adjust expectations, don't rush",
+    "category": "behavior_guidance"
+  },
+  {
+    "brij": "yahan ka niyam alag hai",
+    "hindi": "yahan ke tareeke aur niyam alag hain",
+    "english": "things work differently here",
+    "subtext": "do not compare with other cities",
+    "category": "behavior_guidance"
+  },
+  {
+    "brij": "nikunj ki baat kam hoti hai",
+    "hindi": "nikunj ke baare mein zyada baat nahi hoti",
+    "english": "people speak very little about Nikunj",
+    "subtext": "privacy is a form of respect",
+    "category": "nikunj_context"
+  },
+  {
+    "brij": "nikunj dekhne ki cheez nahi",
+    "hindi": "nikunj sirf dekhne ki jagah nahi hai",
+    "english": "Nikunj is not meant for sightseeing",
+    "subtext": "presence does not mean permission",
+    "category": "nikunj_context"
+  },
+  {
+    "brij": "raat ki baat nikunj mein nahi hoti",
+    "hindi": "nikunj mein raat ki baaton par charcha nahi hoti",
+    "english": "night matters of Nikunj are not discussed",
+    "subtext": "silence is intentional, not secrecy",
+    "category": "nikunj_context"
+  },
+  {
+    "brij": "bihari ji apni marzi ke malik hain",
+    "hindi": "banke bihari ji sab kuch apni ichha se karte hain",
+    "english": "Banke Bihari acts by his own will",
+    "subtext": "no fixed timing or guarantees",
+    "category": "banke_bihari_context"
+  },
+  {
+    "brij": "bihari ji ke darshan ka niyam alag hai",
+    "hindi": "banke bihari ji ke darshan ke tareeke alag hain",
+    "english": "darshan works differently at Banke Bihari",
+    "subtext": "do not expect standard temple rules",
+    "category": "banke_bihari_context"
+  },
+  {
+    "brij": "bihari ji ko dekhna hi seva hai",
+    "hindi": "sirf darshan bhi bhakti maana jaata hai",
+    "english": "simply seeing Banke Bihari is considered service",
+    "subtext": "no ritual performance required",
+    "category": "banke_bihari_context"
+  },
+  {
+    "brij": "yahan shor kam, bhaav zyada hai",
+    "hindi": "yahan bhavna zyada aur shor kam maana jaata hai",
+    "english": "emotion matters more than noise here",
+    "subtext": "feel, don't perform devotion",
+    "category": "banke_bihari_context"
+  },
+  {
+    "brij": "radha raman ji swayam prakat hain",
+    "hindi": "radha raman ji ko swayam prakat maana jaata hai",
+    "english": "Radha Raman is believed to be self-manifested",
+    "subtext": "deep reverence, not historical debate",
+    "category": "radha_raman_context"
+  },
+  {
+    "brij": "radha raman ji mein maryada zyada hai",
+    "hindi": "radha raman mandir mein shant aur maryadit bhavna hoti hai",
+    "english": "Radha Raman emphasizes dignity and restraint",
+    "subtext": "quiet devotion is preferred",
+    "category": "radha_raman_context"
+  },
+  {
+    "brij": "yahan seva chup-chaap hoti hai",
+    "hindi": "radha raman mandir mein seva shant roop se hoti hai",
+    "english": "service here is done quietly",
+    "subtext": "no display of devotion",
+    "category": "radha_raman_context"
+  },
+  {
+    "brij": "radhe radhe bole bina baat poori nahi hoti",
+    "hindi": "radha ka naam liye bina baat adhoori lagti hai",
+    "english": "conversation feels incomplete without saying Radhe Radhe",
+    "subtext": "emotional alignment before interaction",
+    "category": "greeting"
+  },
+  {
+    "brij": "dham mein rehna bhi seva hai",
+    "hindi": "vrindavan mein rehna bhi bhakti maana jaata hai",
+    "english": "living in the Dham itself is considered service",
+    "subtext": "presence carries responsibility",
+    "category": "belief_expression"
+  },
+  {
+    "brij": "braj mein har cheez bhaav se chalti hai",
+    "hindi": "braj mein sab kuch bhavna se hi hota hai",
+    "english": "everything in Braj runs on emotion",
+    "subtext": "logic follows feeling here",
+    "category": "place_identity"
+  }
+]

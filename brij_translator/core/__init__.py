@@ -1,0 +1,1 @@
+"""Core translation and processing components."""

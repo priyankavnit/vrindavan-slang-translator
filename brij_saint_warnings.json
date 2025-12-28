@@ -1,0 +1,107 @@
+[
+  {
+    "brij": "braj mein jaldi mat karo",
+    "hindi": "braj mein zyada jaldi karna theek nahi",
+    "english": "do not rush in Braj",
+    "subtext": "haste disrupts emotional alignment",
+    "category": "saint_warning"
+  },
+  {
+    "brij": "yahan sab cheez ka hisaab mat lagao",
+    "hindi": "braj mein ginti aur hisaab theek nahi maana jaata",
+    "english": "do not calculate everything here",
+    "subtext": "devotion is not transactional",
+    "category": "saint_warning"
+  },
+  {
+    "brij": "braj ko samajhne ke liye behas mat karo",
+    "hindi": "braj ko samajhne ke liye tark-vitark sahi nahi",
+    "english": "do not argue to understand Braj",
+    "subtext": "debate blocks emotional learning",
+    "category": "saint_warning"
+  },
+  {
+    "brij": "nikunj ki baat pooch-pooch ke mat nikaalo",
+    "hindi": "nikunj ke vishay mein zyada poochhna theek nahi",
+    "english": "do not probe about Nikunj repeatedly",
+    "subtext": "privacy is sacred",
+    "category": "saint_warning"
+  },
+  {
+    "brij": "raat ki baaton ko din mein mat laao",
+    "hindi": "nikunj ya raat ke vishayon par charcha na karein",
+    "english": "do not bring night matters into discussion",
+    "subtext": "some things are protected by silence",
+    "category": "saint_warning"
+  },
+  {
+    "brij": "braj mein ahankaar le kar mat aao",
+    "hindi": "braj mein ghamand ke saath aana uchit nahi",
+    "english": "do not bring ego into Braj",
+    "subtext": "humility is mandatory here",
+    "category": "saint_warning"
+  },
+  {
+    "brij": "yahan har cheez ka jawaab mat maango",
+    "hindi": "braj mein har prashn ka seedha uttar nahi hota",
+    "english": "do not demand answers for everything",
+    "subtext": "understanding comes gradually",
+    "category": "saint_warning"
+  },
+  {
+    "brij": "seva ko dikhane ka kaam mat banao",
+    "hindi": "seva ka pradarshan karna theek nahi",
+    "english": "do not turn service into display",
+    "subtext": "performative devotion is discouraged",
+    "category": "saint_warning"
+  },
+  {
+    "brij": "braj mein bolne se pehle sunna seekho",
+    "hindi": "pehle sunna, phir bolna sahi maana jaata hai",
+    "english": "learn to listen before speaking in Braj",
+    "subtext": "listening is a form of respect",
+    "category": "saint_warning"
+  },
+  {
+    "brij": "radha ke bhaav ko chhota mat samjho",
+    "hindi": "radha ke prem ko halka mat lo",
+    "english": "do not trivialize Radha's emotion",
+    "subtext": "Radha represents deepest love",
+    "category": "saint_warning"
+  },
+  {
+    "brij": "shyam ki leela ko kahani mat banao",
+    "hindi": "krishna ki leela ko sirf kahani samajhna galat hai",
+    "english": "do not treat Krishna's leela as mere stories",
+    "subtext": "leela is lived emotion, not entertainment",
+    "category": "saint_warning"
+  },
+  {
+    "brij": "braj mein gyaan ka bojh mat lao",
+    "hindi": "braj mein apna gyaan dikhana theek nahi",
+    "english": "do not bring intellectual arrogance into Braj",
+    "subtext": "knowledge without humility blocks grace",
+    "category": "saint_warning"
+  },
+  {
+    "brij": "mandir ko ghoomne ki jagah mat samjho",
+    "hindi": "mandir sirf paryatan sthal nahi hota",
+    "english": "do not treat temples as tourist spots",
+    "subtext": "presence demands reverence",
+    "category": "saint_warning"
+  },
+  {
+    "brij": "braj mein har baat shabd mein mat baandho",
+    "hindi": "har cheez ko shabdon mein baandhna zaroori nahi",
+    "english": "do not try to put everything into words",
+    "subtext": "some truths are experiential",
+    "category": "saint_warning"
+  },
+  {
+    "brij": "yahan aake apni gati mat chalao",
+    "hindi": "braj mein apni raftaar thopna theek nahi",
+    "english": "do not impose your pace here",
+    "subtext": "Braj has its own rhythm",
+    "category": "saint_warning"
+  }
+]

@@ -1,0 +1,148 @@
+{
+  "vocabulary": [
+    {
+      "brij_term": "वृंदावन",
+      "hindi_translation": "वृंदावन",
+      "english_translation": "Vrindavan",
+      "category": "tourism",
+      "subcategory": "places",
+      "cultural_context": {
+        "spiritual_significance": "Sacred town where Krishna spent his youth, major pilgrimage destination",
+        "historical_background": "Home to numerous temples and sacred sites, center of Krishna devotion",
+        "related_concepts": ["Krishna", "pilgrimage", "temples", "sacred_land"],
+        "confidence": 0.95
+      },
+      "tags": ["tourism", "pilgrimage", "places", "krishna", "sacred"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.95,
+      "needs_review": false
+    },
+    {
+      "brij_term": "गोकुल",
+      "hindi_translation": "गोकुल",
+      "english_translation": "Gokul",
+      "category": "tourism",
+      "subcategory": "places",
+      "cultural_context": {
+        "spiritual_significance": "Village where Krishna spent his childhood, known for his leelas",
+        "historical_background": "Sacred place of Krishna's childhood pastimes and divine plays",
+        "related_concepts": ["Krishna", "childhood", "leela", "pastimes"],
+        "confidence": 0.9
+      },
+      "tags": ["tourism", "pilgrimage", "places", "krishna", "childhood"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    {
+      "brij_term": "गोवर्धन",
+      "hindi_translation": "गोवर्धन",
+      "english_translation": "Govardhan",
+      "category": "tourism",
+      "subcategory": "places",
+      "cultural_context": {
+        "spiritual_significance": "Sacred hill lifted by Krishna to protect villagers from Indra's wrath",
+        "historical_background": "Important site for devotees to visit and circumambulate (parikrama)",
+        "related_concepts": ["Krishna", "protection", "parikrama", "leela"],
+        "confidence": 0.9
+      },
+      "tags": ["tourism", "pilgrimage", "places", "krishna", "govardhan", "parikrama"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    {
+      "brij_term": "मथुरा",
+      "hindi_translation": "मथुरा",
+      "english_translation": "Mathura",
+      "category": "tourism",
+      "subcategory": "places",
+      "cultural_context": {
+        "spiritual_significance": "Birthplace of Lord Krishna, one of the seven sacred cities",
+        "historical_background": "Ancient city with rich Krishna heritage and numerous temples",
+        "related_concepts": ["Krishna", "birthplace", "sacred_city", "temples"],
+        "confidence": 0.95
+      },
+      "tags": ["tourism", "pilgrimage", "places", "krishna", "birthplace", "sacred"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.95,
+      "needs_review": false
+    },
+    {
+      "brij_term": "बरसाना",
+      "hindi_translation": "बरसाना",
+      "english_translation": "Barsana",
+      "category": "tourism",
+      "subcategory": "places",
+      "cultural_context": {
+        "spiritual_significance": "Radha's village, famous for Lathmar Holi celebrations",
+        "historical_background": "Sacred place associated with Radha, known for unique Holi traditions",
+        "related_concepts": ["Radha", "Holi", "lathmar", "village"],
+        "confidence": 0.9
+      },
+      "tags": ["tourism", "pilgrimage", "places", "radha", "holi", "festival"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    {
+      "brij_term": "नंदगांव",
+      "hindi_translation": "नंदगांव",
+      "english_translation": "Nandgaon",
+      "category": "tourism",
+      "subcategory": "places",
+      "cultural_context": {
+        "spiritual_significance": "Village of Nanda Baba, Krishna's foster father",
+        "historical_background": "Associated with Krishna's childhood and Holi celebrations",
+        "related_concepts": ["Krishna", "Nanda", "childhood", "holi"],
+        "confidence": 0.85
+      },
+      "tags": ["tourism", "pilgrimage", "places", "krishna", "nanda", "holi"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.85,
+      "needs_review": false
+    },
+    {
+      "brij_term": "राधाकुंड",
+      "hindi_translation": "राधाकुंड",
+      "english_translation": "Radha Kund",
+      "category": "tourism",
+      "subcategory": "places",
+      "cultural_context": {
+        "spiritual_significance": "Sacred pond associated with Radha, most sacred place in Vrindavan",
+        "historical_background": "Created by Krishna for Radha, site of deep devotional practices",
+        "related_concepts": ["Radha", "Krishna", "sacred_pond", "devotion"],
+        "confidence": 0.9
+      },
+      "tags": ["tourism", "pilgrimage", "places", "radha", "krishna", "sacred", "pond"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    {
+      "brij_term": "कुसुम सरोवर",
+      "hindi_translation": "कुसुम सरोवर",
+      "english_translation": "Kusum Sarovar",
+      "category": "tourism",
+      "subcategory": "places",
+      "cultural_context": {
+        "spiritual_significance": "Beautiful lake where Radha used to pick flowers for Krishna",
+        "historical_background": "Scenic spot with historical architecture and spiritual significance",
+        "related_concepts": ["Radha", "Krishna", "flowers", "lake"],
+        "confidence": 0.85
+      },
+      "tags": ["tourism", "pilgrimage", "places", "radha", "krishna", "lake", "flowers"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.85,
+      "needs_review": false
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "vocabulary": [
+    {
+      "brij_term": "माखन",
+      "hindi_translation": "मक्खन",
+      "english_translation": "butter",
+      "category": "everyday",
+      "subcategory": "food",
+      "cultural_context": {
+        "spiritual_significance": "Associated with Krishna's childhood stories of stealing butter, symbol of divine sweetness",
+        "historical_background": "Often mentioned in devotional contexts and local cuisine",
+        "related_concepts": ["Krishna", "childhood", "sweetness", "innocence"],
+        "confidence": 0.9
+      },
+      "tags": ["everyday", "food", "krishna", "childhood", "sweetness"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    {
+      "brij_term": "गोपी",
+      "hindi_translation": "गोपिका",
+      "english_translation": "cowherd girl",
+      "category": "everyday",
+      "subcategory": "people",
+      "cultural_context": {
+        "spiritual_significance": "Devotees of Krishna, traditional cowherd girls of Vrindavan",
+        "historical_background": "Central figures in Krishna leelas, represent pure devotion",
+        "related_concepts": ["Krishna", "devotion", "Vrindavan", "pastoral_life"],
+        "confidence": 0.9
+      },
+      "tags": ["everyday", "people", "krishna", "devotion", "traditional"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    {
+      "brij_term": "ग्वाल",
+      "hindi_translation": "ग्वाला",
+      "english_translation": "cowherd boy",
+      "category": "everyday",
+      "subcategory": "people",
+      "cultural_context": {
+        "spiritual_significance": "Krishna's friends and companions in his childhood pastimes",
+        "historical_background": "Traditional occupation in Brij region, Krishna's playmates",
+        "related_concepts": ["Krishna", "friendship", "childhood", "cows"],
+        "confidence": 0.85
+      },
+      "tags": ["everyday", "people", "krishna", "friendship", "traditional"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.85,
+      "needs_review": false
+    },
+    {
+      "brij_term": "दही",
+      "hindi_translation": "दही",
+      "english_translation": "yogurt",
+      "category": "everyday",
+      "subcategory": "food",
+      "cultural_context": {
+        "spiritual_significance": "Associated with Krishna's love for dairy products, symbol of purity",
+        "historical_background": "Traditional food in Brij region, often mentioned in Krishna stories",
+        "related_concepts": ["Krishna", "dairy", "purity", "traditional_food"],
+        "confidence": 0.8
+      },
+      "tags": ["everyday", "food", "krishna", "dairy", "traditional"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.8,
+      "needs_review": false
+    },
+    {
+      "brij_term": "गाय",
+      "hindi_translation": "गाय",
+      "english_translation": "cow",
+      "category": "everyday",
+      "subcategory": "animals",
+      "cultural_context": {
+        "spiritual_significance": "Sacred animal in Hindu tradition, central to Krishna's pastoral life",
+        "historical_background": "Krishna as Gopal (protector of cows), symbol of gentleness and giving",
+        "related_concepts": ["Krishna", "sacred", "pastoral_life", "protection"],
+        "confidence": 0.9
+      },
+      "tags": ["everyday", "animals", "krishna", "sacred", "pastoral"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    {
+      "brij_term": "बछड़ा",
+      "hindi_translation": "बछड़ा",
+      "english_translation": "calf",
+      "category": "everyday",
+      "subcategory": "animals",
+      "cultural_context": {
+        "spiritual_significance": "Young cows that Krishna would tend and play with",
+        "historical_background": "Part of Krishna's pastoral childhood in Gokul and Vrindavan",
+        "related_concepts": ["Krishna", "childhood", "pastoral_life", "innocence"],
+        "confidence": 0.8
+      },
+      "tags": ["everyday", "animals", "krishna", "childhood", "pastoral"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.8,
+      "needs_review": false
+    },
+    {
+      "brij_term": "खीर",
+      "hindi_translation": "खीर",
+      "english_translation": "rice pudding",
+      "category": "everyday",
+      "subcategory": "food",
+      "cultural_context": {
+        "spiritual_significance": "Sweet dish often offered to Krishna, symbol of devotion and sweetness",
+        "historical_background": "Traditional sweet in Brij region, commonly prepared for festivals",
+        "related_concepts": ["Krishna", "offering", "sweetness", "festival"],
+        "confidence": 0.8
+      },
+      "tags": ["everyday", "food", "krishna", "sweet", "offering", "festival"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.8,
+      "needs_review": false
+    },
+    {
+      "brij_term": "लड्डू",
+      "hindi_translation": "लड्डू",
+      "english_translation": "laddu (sweet ball)",
+      "category": "everyday",
+      "subcategory": "food",
+      "cultural_context": {
+        "spiritual_significance": "Popular sweet offering to Krishna, especially during festivals",
+        "historical_background": "Traditional sweet in Indian culture, Krishna's favorite",
+        "related_concepts": ["Krishna", "offering", "festival", "sweetness"],
+        "confidence": 0.8
+      },
+      "tags": ["everyday", "food", "krishna", "sweet", "offering", "festival"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.8,
+      "needs_review": false
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "vocabulary": [
+    {
+      "brij_term": "राधे",
+      "hindi_translation": "राधा जी",
+      "english_translation": "Radha",
+      "category": "devotional",
+      "subcategory": "deity_names",
+      "cultural_context": {
+        "spiritual_significance": "Divine consort of Krishna, representing divine love and devotion",
+        "historical_background": "Central figure in Brij devotion and Krishna leelas",
+        "related_concepts": ["Krishna", "devotion", "divine_love"],
+        "confidence": 0.9
+      },
+      "tags": ["devotional", "spiritual", "formal", "radha"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    {
+      "brij_term": "कान्हा",
+      "hindi_translation": "कृष्ण",
+      "english_translation": "Krishna",
+      "category": "devotional",
+      "subcategory": "deity_names",
+      "cultural_context": {
+        "spiritual_significance": "Affectionate name for Lord Krishna, emphasizing his playful and loving nature",
+        "historical_background": "Used in bhajans, prayers, and casual devotional conversation",
+        "related_concepts": ["Radha", "devotion", "leela"],
+        "confidence": 0.9
+      },
+      "tags": ["devotional", "spiritual", "krishna"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    {
+      "brij_term": "गोकुल",
+      "hindi_translation": "गोकुल",
+      "english_translation": "Gokul",
+      "category": "tourism",
+      "subcategory": "places",
+      "cultural_context": {
+        "spiritual_significance": "Sacred village where Krishna spent his childhood",
+        "historical_background": "Known for Krishna's leelas and divine plays",
+        "related_concepts": ["Krishna", "childhood", "leela"],
+        "confidence": 0.9
+      },
+      "tags": ["tourism", "pilgrimage", "places", "krishna"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    {
+      "brij_term": "माखन",
+      "hindi_translation": "मक्खन",
+      "english_translation": "butter",
+      "category": "everyday",
+      "subcategory": "food",
+      "cultural_context": {
+        "spiritual_significance": "Associated with Krishna's childhood stories of stealing butter",
+        "historical_background": "Symbol of divine sweetness and childhood innocence",
+        "related_concepts": ["Krishna", "childhood", "sweetness"],
+        "confidence": 0.8
+      },
+      "tags": ["everyday", "food", "krishna"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.8,
+      "needs_review": false
+    },
+    {
+      "brij_term": "बंसी",
+      "hindi_translation": "बांसुरी",
+      "english_translation": "flute",
+      "category": "cultural",
+      "subcategory": "instruments",
+      "cultural_context": {
+        "spiritual_significance": "Krishna's divine flute that enchanted all of creation",
+        "historical_background": "Central to Krishna's iconography and devotional music",
+        "related_concepts": ["Krishna", "music", "enchantment"],
+        "confidence": 0.9
+      },
+      "tags": ["cultural", "music", "krishna", "spiritual"],
+      "contributor": "curated",
+      "verified": true,
+      "confidence": 0.9,
+      "needs_review": false
+    }
+  ]
+}
